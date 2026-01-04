@@ -6,7 +6,7 @@ import brandLogo from "@assets/generated_images/../LOGO_BIOTERAPIAS_FINAL_176754
 
 export default function Hero() {
   return (
-    <section id="hero" className="relative h-screen w-full flex items-center justify-center overflow-hidden">
+    <section id="hero" className="relative min-h-screen w-full flex items-center justify-center overflow-hidden py-20 md:py-0">
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <motion.img
@@ -18,45 +18,45 @@ export default function Hero() {
           className="w-full h-full object-cover"
         />
         {/* Dark Overlay */}
-        <div className="absolute inset-0 bg-black/40 backdrop-blur-[1px]"></div>
+        <div className="absolute inset-0 bg-black/50 backdrop-blur-[1px]"></div>
       </div>
 
-      <div className="container relative z-10 px-4 pt-20 text-center flex flex-col items-center">
+      <div className="container relative z-10 px-4 flex flex-col items-center">
         <motion.div
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
-          className="mb-8 relative"
+          className="mb-6 md:mb-10 relative"
         >
-          <div className="w-24 h-24 md:w-32 md:h-32 rounded-full bg-white p-2 shadow-2xl ring-4 ring-white/10 mx-auto">
+          <div className="w-28 h-28 md:w-36 md:h-36 rounded-full bg-white p-3 shadow-2xl ring-4 ring-white/20 mx-auto flex items-center justify-center overflow-hidden">
             <img 
               src={brandLogo} 
               alt="BioTerapias Logo" 
-              className="w-full h-full object-contain"
+              className="w-full h-full object-contain scale-110"
             />
           </div>
-          <div className="absolute inset-0 rounded-full animate-ping-slow bg-white/20 -z-10"></div>
+          <div className="absolute inset-0 rounded-full animate-ping-slow bg-white/10 -z-10 scale-125"></div>
         </motion.div>
 
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="max-w-4xl"
+          className="max-w-4xl w-full"
         >
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold text-white mb-6 leading-tight drop-shadow-lg">
-            Equilibrio para tu cuerpo. <br />
-            <span className="text-primary/90">Calma para tu mente.</span>
+          <h1 className="text-4xl md:text-6xl lg:text-8xl font-heading font-bold text-white mb-6 md:mb-8 leading-[1.1] drop-shadow-2xl">
+            Equilibrio para tu cuerpo. <br className="hidden md:block" />
+            <span className="text-primary">Calma para tu mente.</span>
           </h1>
           
-          <p className="text-lg md:text-xl text-gray-100 max-w-2xl mx-auto mb-10 leading-relaxed font-light">
+          <p className="text-lg md:text-2xl text-white/90 max-w-2xl mx-auto mb-10 md:mb-14 leading-relaxed font-light drop-shadow-md">
             Terapias complementarias en Quito para aliviar tensión, recuperar bienestar y acompañarte con un plan claro y responsable.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
+          <div className="flex flex-col sm:flex-row gap-4 md:gap-6 justify-center items-center mb-12 md:mb-20">
             <Button 
               size="lg" 
-              className="bg-primary hover:bg-primary/90 text-white font-semibold px-8 py-6 text-lg rounded-full shadow-lg hover:shadow-primary/20 transition-all w-full sm:w-auto"
+              className="bg-primary hover:bg-primary/90 text-white font-bold px-10 py-7 md:py-8 text-lg md:text-xl rounded-full shadow-2xl shadow-primary/40 transition-all hover:scale-105 active:scale-95 w-full sm:w-auto"
               onClick={() => window.open("https://wa.me/593982083340", "_blank")}
             >
               Reservar por WhatsApp
@@ -64,24 +64,24 @@ export default function Hero() {
             <Button 
               variant="outline" 
               size="lg"
-              className="bg-transparent border-white text-white hover:bg-white hover:text-black font-semibold px-8 py-6 text-lg rounded-full w-full sm:w-auto transition-all"
+              className="bg-white/5 border-white/30 text-white hover:bg-white hover:text-black font-bold px-10 py-7 md:py-8 text-lg md:text-xl rounded-full w-full sm:w-auto transition-all backdrop-blur-md hover:scale-105 active:scale-95"
               onClick={() => document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' })}
             >
               Ver terapias
             </Button>
           </div>
 
-          <div className="flex flex-wrap justify-center gap-4 md:gap-8 text-white/90 text-sm md:text-base font-medium">
-            <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full backdrop-blur-md">
-              <Home className="w-4 h-4 text-primary" />
+          <div className="flex flex-wrap justify-center gap-3 md:gap-6 text-white text-sm md:text-base font-semibold">
+            <div className="flex items-center gap-2 bg-white/10 border border-white/20 px-5 py-2.5 rounded-full backdrop-blur-xl shadow-xl">
+              <Home className="w-5 h-5 text-primary" />
               <span>Consultorio + A domicilio</span>
             </div>
-            <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full backdrop-blur-md">
-              <CheckCircle className="w-4 h-4 text-primary" />
+            <div className="flex items-center gap-2 bg-white/10 border border-white/20 px-5 py-2.5 rounded-full backdrop-blur-xl shadow-xl">
+              <CheckCircle className="w-5 h-5 text-primary" />
               <span>Valoración previa</span>
             </div>
-            <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full backdrop-blur-md">
-              <Calendar className="w-4 h-4 text-primary" />
+            <div className="flex items-center gap-2 bg-white/10 border border-white/20 px-5 py-2.5 rounded-full backdrop-blur-xl shadow-xl">
+              <Calendar className="w-5 h-5 text-primary" />
               <span>Agenda rápida</span>
             </div>
           </div>
@@ -89,10 +89,10 @@ export default function Hero() {
       </div>
 
       <motion.div 
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 text-white/50 animate-bounce cursor-pointer"
+        className="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/60 animate-bounce cursor-pointer hidden md:block"
         onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
       >
-        <ArrowDown className="w-8 h-8" />
+        <ArrowDown className="w-10 h-10" />
       </motion.div>
 
       <div className="absolute bottom-2 right-4 text-white/30 text-xs text-right hidden md:block">
