@@ -1,0 +1,224 @@
+Crea un sitio web elegante, moderno y altamente confiable para “BioTerapias” — centro de terapias naturales complementarias en Quito (sector Caupicho). El sitio debe estar 100% alineado al logo (yin-yang biomagnético) y su lenguaje visual: contraste premium, claridad clínica, energía equilibrada (positivo/negativo), con copy persuasivo y responsable (sin prometer curas milagrosas).
+DISEÑO Y ESTÉTICA (alineado al logo)
+•	Paleta de colores (brand-first, basada en el logo):
+o	Negro carbón (#111111) – fondo/headers premium
+o	Blanco limpio (#FFFFFF) – base, claridad clínica
+o	Rojo profundo (inspirado en el logo) (#B01212) – CTA principal/acentos
+o	Gris suave (#F3F4F6) – fondos de secciones, cards
+o	Gris texto (#2C2C2C) – tipografía secundaria
+o	Acento opcional “salud” muy sutil (solo si hace falta): Verde salvia (#7BAE8E) para badges de “seguridad/valoración” (no competir con el rojo)
+•	Tipografía:
+o	Títulos: Sans moderna con autoridad (estilo Montserrat / Poppins / Sora)
+o	Cuerpo: Sans ultra legible (estilo Inter / Source Sans 3)
+o	Jerarquías muy claras: H1 impactante, H2 con ritmo, textos cortos y escaneables
+•	Estilo visual:
+o	Minimalista, sofisticado, “clínica boutique”
+o	Cards con bordes suaves, sombras leves, mucho aire
+o	Iconografía lineal consistente (salud, calendario, casa, ubicación, WhatsApp)
+o	Elementos circulares / divisores curvos inspirados en el yin-yang (muy sutil)
+•	Fotografía/ilustración:
+o	Fotos de bienestar/terapia de alta calidad (placeholders de Unsplash)
+o	Ilustraciones limpias y didácticas para explicar cada terapia (íconos o gráficos simples)
+•	Animaciones:
+o	Fade-in y slide-up suaves al scroll
+o	Microinteracciones: hover en botones/cards, indicador de progreso/scroll
+•	Tono de marca (copy):
+o	Profesional, cálido, directo, moderno
+o	Enfoque: “plan + acompañamiento + resultados realistas”
+o	Evitar claims médicos (“cura”, “garantizado”, “elimina toxinas”, “trata cáncer/diabetes”)
+________________________________________
+HERO SECTION (impacto + conversión inmediata)
+•	Imagen fullscreen: ambiente clínico-limpio y humano (terapeuta + paciente, manos, calma)
+•	Overlay oscuro sutil para legibilidad (35–45% opacity)
+•	Título H1 (grande y directo):
+o	“Equilibrio para tu cuerpo. Calma para tu mente.”
+•	Subtítulo (orientado a beneficio + confianza):
+o	“Terapias complementarias en Quito para aliviar tensión, recuperar bienestar y acompañarte con un plan claro y responsable.”
+•	Dos botones CTA:
+1.	“Reservar por WhatsApp” (rojo profundo, sólido)
+2.	“Ver terapias” (outline blanco o negro según fondo)
+•	Chips de confianza debajo (con íconos):
+o	“Consultorio + a domicilio”
+o	“Valoración previa”
+o	“Agenda rápida”
+•	Indicador de scroll animado en la parte inferior
+•	Microcopy legal/ético corto (bajo los CTAs):
+o	“Terapias complementarias. No sustituyen atención médica.”
+________________________________________
+SOBRE NOSOTROS (credibilidad + diferenciador)
+•	Layout dos columnas: texto izquierda, imagen derecha (equipo/instalación)
+•	Historia breve (2–3 párrafos, copy moderno):
+o	“BioTerapias nace para ofrecer un enfoque de bienestar donde lo principal es escucharte, entender tu caso y acompañarte con un plan realista. Aquí no vendemos ‘milagros’: trabajamos con procesos, seguimiento y atención humana.”
+•	Misión y filosofía:
+o	“Ayudar a las personas a sentirse mejor, con terapias complementarias, comunicación honesta y protocolos de seguridad.”
+•	Bloque “Lo que nos hace diferentes” (bullets cortos):
+o	“Plan personalizado, no sesiones al azar”
+o	“Enfoque responsable (sin promesas falsas)”
+o	“Atención a domicilio en Quito”
+o	“Reserva simple por WhatsApp”
+•	Foto del responsable/terapeuta (placeholder) con nombre y trayectoria (texto breve)
+•	Estadísticas destacadas con íconos (placeholders):
+o	“Sesiones realizadas”
+o	“Años de experiencia”
+o	“Pacientes satisfechos”
+o	“Atención a domicilio”
+________________________________________
+SERVICIOS (tarjetas premium + beneficios claros + CTA)
+Diseño en grid (3 columnas desktop, 1 mobile). Cada tarjeta incluye:
+•	Nombre de terapia
+•	1 línea de “para qué sirve” (beneficio principal)
+•	2–3 bullets “ideal si…”
+•	Badge “Valoración previa” si aplica
+•	Botón: “Reservar”
+Servicios (copy listo para web):
+1.	Biomagnetismo con imanes
+•	“Apoya relajación, equilibrio y bienestar general.”
+•	Ideal si: “tensión física”, “cansancio mental”, “estrés sostenido”.
+2.	Terapia emocional con imanes
+•	“Sesión guiada para descargar, regular y recuperar calma.”
+•	Ideal si: “sobrecarga emocional”, “ansiedad situacional”, “agotamiento”.
+3.	Desintoxicación iónica (baño/ducha de pies)
+•	“Experiencia de pausa profunda para descanso y sensación de ligereza.”
+•	Ideal si: “semana intensa”, “estrés”, “sueño irregular”.
+4.	Limpieza intestinal (hidrolavado de colon)
+•	“Acompañamiento digestivo con selección y criterios de seguridad.”
+•	Badge: “Valoración previa obligatoria”.
+5.	Conoterapia (bienestar auditivo)
+•	“Autocuidado tradicional con enfoque responsable y orientativo.”
+•	Nota corta: “Ante dolor, zumbidos o infección, se recomienda valoración médica.”
+6.	Terapia neural del dolor
+•	“Enfoque especializado para dolor persistente (previa evaluación).”
+•	Badge: “Evaluación obligatoria”.
+Nota responsable visible al final de la sección:
+•	“Estas terapias son complementarias y no sustituyen atención médica. Si hay señales de alarma, te orientamos para una valoración profesional.”
+________________________________________
+“TERAPIAS” INTERACTIVO (tabs por objetivo – mejora conversión)
+Implementar tabs:
+•	Estrés & descanso
+•	Bienestar corporal
+•	Bienestar digestivo
+•	Dolor & recuperación
+•	A domicilio
+Dentro de cada tab:
+•	Lista de terapias recomendadas
+•	“Qué puedes esperar” (3 bullets)
+•	“Duración / frecuencia sugerida” (placeholders)
+•	CTA: “Reservar por WhatsApp”
+•	Íconos de consideraciones (ej. “valoración previa”, “no apto para todos”)
+Botón extra:
+•	“Descargar guía de terapias (PDF)” (placeholder)
+________________________________________
+NUESTRO MÉTODO (estructura que genera confianza)
+Sección tipo timeline o 4 pasos con íconos:
+1.	Valoración inicial (10–15 min)
+o	“Entendemos tu objetivo, antecedentes y necesidades.”
+2.	Plan recomendado
+o	“Elegimos la terapia adecuada y una ruta realista.”
+3.	Sesión + recomendaciones simples
+o	“Acciones fáciles para sostener el bienestar.”
+4.	Seguimiento y ajuste
+o	“Medimos, ajustamos y cuidamos tu progreso.”
+CTA al final:
+•	“Agendar valoración”
+________________________________________
+GALERÍA (estilo editorial + lightbox)
+•	Grid tipo masonry (3 columnas desktop, 1 mobile)
+•	Mix: instalaciones, equipo, atención, bienestar, a domicilio (placeholders)
+•	Lightbox al clic
+•	Hover: zoom suave + ícono expandir
+________________________________________
+SISTEMA DE RESERVACIONES (enfoque WhatsApp-first + formulario)
+•	Sección con fondo suave + tarjeta blanca destacada
+•	Formulario con validación básica:
+o	Servicio (dropdown)
+o	Modalidad (Consultorio / A domicilio)
+o	Fecha
+o	Hora
+o	Nombre completo
+o	Teléfono
+o	Email
+o	Dirección (solo si es A domicilio)
+o	Comentarios (opcional)
+•	Botón principal rojo: “Confirmar reservación”
+•	Confirmación animada post-submit:
+o	“¡Listo! Te contactaremos para confirmar tu cita.”
+•	Alternativas rápidas:
+o	Botón grande: “WhatsApp 0982083340”
+o	Botón: “Llamar ahora” (click-to-call)
+________________________________________
+RESEÑAS Y TESTIMONIALES (prueba social)
+•	Carousel automático (3–4)
+•	Cada testimonio:
+o	texto 2–3 líneas
+o	nombre
+o	5 estrellas
+o	avatar (placeholder)
+•	Botón: “Déjanos tu reseña”
+•	Nota: “Inspirado en reseñas reales” (no afirmar integración si no existe)
+________________________________________
+UBICACIÓN Y CONTACTO (muy local y accionable)
+•	Google Maps embed (Quito, Caupicho)
+•	Bloques con íconos:
+o	Dirección: Quito, sector Caupicho, calle E5 y S52B, a 2 cuadras de la iglesia de Caupicho
+o	Reservas: 0982083340
+o	Horarios:
+	L–V: 08:00 a 17:00
+	Sáb: 08:00 a 14:00
+o	Servicio a domicilio: “Tratamientos a domicilio en Quito y alrededores”
+•	Botones:
+o	“Abrir en Google Maps”
+o	“WhatsApp”
+o	“Llamar”
+________________________________________
+FAQ (objeciones típicas que convierten)
+•	“¿En cuánto tiempo se nota?”
+•	“¿Cuántas sesiones necesito?”
+•	“¿Puedo combinar terapias?”
+•	“¿Atienden a domicilio?”
+•	“¿Es para todos?”
+•	“¿Reemplaza al médico?” → “No. Es complementario.”
+________________________________________
+FOOTER (branding alineado + conversión)
+•	Fondo negro carbón (#111111)
+•	3 columnas:
+1.	Logo + tagline: “Equilibrio real. Acompañamiento responsable.”
+2.	Links rápidos (Inicio, Terapias, Método, Reservas, Ubicación)
+3.	Newsletter: “Recibe tips de bienestar y novedades”
+•	Redes sociales con íconos (en rojo/dorado suave)
+•	Barra inferior:
+o	Copyright
+o	“Diseñado por [tu nombre]”
+o	Íconos métodos de pago (placeholders)
+________________________________________
+CARACTERÍSTICAS TÉCNICAS (obligatorias)
+•	100% responsive (mobile-first)
+•	Smooth scroll entre secciones
+•	Navbar fijo que se hace más pequeño al scroll
+•	Lazy loading en imágenes
+•	Optimización de imágenes (WebP recomendado)
+•	Animaciones de entrada (fade, slide-up)
+•	Hover states en botones/links/cards
+•	Formularios con validación básica
+•	SEO local básico:
+o	titles/meta
+o	schema LocalBusiness (si aplica)
+o	keywords: “terapias complementarias Quito”, “biomagnetismo Caupicho”, “terapias a domicilio Quito”
+________________________________________
+MOBILE CONSIDERATIONS (para vender desde el celular)
+•	Menú hamburguesa animado
+•	CTAs grandes (fáciles de tocar)
+•	Botón flotante de WhatsApp permanente
+•	Galería 1 columna
+•	Formulario full width
+•	Botón “click to call”
+•	Horarios y dirección visibles sin scroll excesivo
+•	El diseño debe sentirse sofisticado pero acogedor, Prioriza la legibilidad, imágenes de calidad y facilidad de navegación.
+________________________________________
+COPY EXTRA (microcopys listos para usar)
+•	Badge: “Valoración previa”
+•	Badge: “A domicilio”
+•	Badge: “Enfoque complementario”
+•	Microcopy CTA: “Reserva en 1 minuto por WhatsApp”
+•	Aviso ético: “Terapias complementarias. No sustituyen atención médica.”
+El diseño debe sentirse premium, seguro y moderno, con el contraste y energía del logo (rojo/negro/blanco), priorizando legibilidad, confianza y conversión (WhatsApp-first).
+
