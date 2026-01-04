@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Check, User } from "lucide-react";
-import consultImage from "@assets/generated_images/therapist_consulting_with_patient_friendly.png";
+
+const aboutImage = "https://res.cloudinary.com/dtqrmtxpo/image/upload/v1767564198/patocert3_zptal0.jpg";
 
 export default function About() {
   return (
@@ -73,7 +74,7 @@ export default function About() {
               whileHover={{ scale: 1.02 }}
               transition={{ duration: 0.4 }}
             >
-               <img src={consultImage} alt="Consultorio" className="w-full h-full object-cover" />
+               <img src={aboutImage} alt="BioTerapias Profesional" className="w-full h-full object-cover" />
             </motion.div>
             
             {/* Decorative elements */}
