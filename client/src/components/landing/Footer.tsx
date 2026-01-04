@@ -1,67 +1,98 @@
 import { MapPin, Phone, Mail, Clock, Facebook, Instagram } from "lucide-react";
+import brandLogo from "@assets/generated_images/../LOGO_BIOTERAPIAS_FINAL_1767549110772.jpeg";
 
 export default function Footer() {
   return (
-    <footer id="contact" className="bg-secondary text-white pt-16 pb-8">
-      <div className="container px-4 mx-auto">
-        <div className="grid md:grid-cols-3 gap-12 mb-12">
+    <footer id="contact" className="bg-secondary text-white pt-20 pb-8 relative overflow-hidden">
+      {/* Decorative background element */}
+      <div className="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full blur-[100px] -mr-48 -mt-48 pointer-events-none"></div>
+      
+      <div className="container px-4 mx-auto relative z-10">
+        <div className="grid md:grid-cols-12 gap-12 mb-16">
           
           {/* Brand */}
-          <div className="space-y-4">
-            <div className="flex items-center gap-2">
-               <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-black to-white border border-white/20"></div>
-               <span className="text-xl font-heading font-bold">BioTerapias</span>
+          <div className="md:col-span-5 space-y-6">
+            <div className="flex items-center gap-4">
+               <div className="w-16 h-16 rounded-full bg-white p-1 shadow-2xl ring-2 ring-white/10">
+                 <img 
+                   src={brandLogo} 
+                   alt="BioTerapias Logo" 
+                   className="w-full h-full object-contain"
+                 />
+               </div>
+               <div>
+                 <span className="text-2xl font-heading font-bold block leading-none">BioTerapias</span>
+                 <span className="text-xs uppercase tracking-[0.3em] text-primary font-semibold mt-1 block">Salud & Equilibrio</span>
+               </div>
             </div>
-            <p className="text-gray-400 text-sm leading-relaxed">
-              Equilibrio real. Acompañamiento responsable.<br/>
-              Centro de terapias naturales complementarias en Quito.
+            <p className="text-gray-400 text-lg leading-relaxed max-w-md">
+              “El poder curativo de los imanes”. <br/>
+              Centro especializado en terapias complementarias con un enfoque humano y responsable en el sector de Caupicho, Quito.
             </p>
             <div className="flex gap-4 pt-2">
-              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors">
-                <Facebook className="w-5 h-5" />
+              <a href="#" className="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:scale-110 transition-all duration-300 border border-white/10">
+                <Facebook className="w-6 h-6" />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors">
-                <Instagram className="w-5 h-5" />
+              <a href="#" className="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:scale-110 transition-all duration-300 border border-white/10">
+                <Instagram className="w-6 h-6" />
               </a>
             </div>
           </div>
 
           {/* Links */}
-          <div className="space-y-4">
-            <h4 className="text-lg font-bold">Enlaces Rápidos</h4>
-            <ul className="space-y-2 text-gray-400 text-sm">
-              <li><a href="#hero" className="hover:text-white transition-colors">Inicio</a></li>
-              <li><a href="#services" className="hover:text-white transition-colors">Terapias</a></li>
-              <li><a href="#method" className="hover:text-white transition-colors">Nuestro Método</a></li>
-              <li><a href="#reservations" className="hover:text-white transition-colors">Reservar Cita</a></li>
+          <div className="md:col-span-3 space-y-6">
+            <h4 className="text-xl font-bold relative inline-block">
+              Enlaces
+              <span className="absolute bottom-[-8px] left-0 w-8 h-1 bg-primary rounded-full"></span>
+            </h4>
+            <ul className="space-y-3 text-gray-400 text-base">
+              <li><a href="#hero" className="hover:text-primary transition-colors flex items-center gap-2"><span>•</span> Inicio</a></li>
+              <li><a href="#about" className="hover:text-primary transition-colors flex items-center gap-2"><span>•</span> Sobre Nosotros</a></li>
+              <li><a href="#services" className="hover:text-primary transition-colors flex items-center gap-2"><span>•</span> Terapias</a></li>
+              <li><a href="#method" className="hover:text-primary transition-colors flex items-center gap-2"><span>•</span> Nuestro Método</a></li>
+              <li><a href="#reservations" className="hover:text-primary transition-colors flex items-center gap-2"><span>•</span> Reservar Cita</a></li>
             </ul>
           </div>
 
           {/* Contact */}
-          <div className="space-y-4">
-            <h4 className="text-lg font-bold">Contacto</h4>
-            <ul className="space-y-4 text-gray-400 text-sm">
-              <li className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-primary shrink-0" />
-                <span>Quito, Sector Caupicho, calle E5 y S52B.<br/>A 2 cuadras de la iglesia.</span>
+          <div className="md:col-span-4 space-y-6">
+            <h4 className="text-xl font-bold relative inline-block">
+              Contacto Directo
+              <span className="absolute bottom-[-8px] left-0 w-8 h-1 bg-primary rounded-full"></span>
+            </h4>
+            <ul className="space-y-5 text-gray-400 text-base">
+              <li className="flex items-start gap-4 group">
+                <div className="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center shrink-0 group-hover:bg-primary/20 transition-colors">
+                  <MapPin className="w-5 h-5 text-primary" />
+                </div>
+                <span className="group-hover:text-white transition-colors">Quito, Sector Caupicho, calle E5 y S52B. (A 2 cuadras de la iglesia)</span>
               </li>
-              <li className="flex items-center gap-3">
-                <Phone className="w-5 h-5 text-primary shrink-0" />
-                <span>098 208 3340</span>
+              <li className="flex items-center gap-4 group">
+                <div className="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center shrink-0 group-hover:bg-primary/20 transition-colors">
+                  <Phone className="w-5 h-5 text-primary" />
+                </div>
+                <span className="group-hover:text-white transition-colors">098 208 3340</span>
               </li>
-              <li className="flex items-start gap-3">
-                <Clock className="w-5 h-5 text-primary shrink-0" />
-                <span>Lunes - Viernes: 08:00 - 17:00<br/>Sábados: 08:00 - 14:00</span>
+              <li className="flex items-start gap-4 group">
+                <div className="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center shrink-0 group-hover:bg-primary/20 transition-colors">
+                  <Clock className="w-5 h-5 text-primary" />
+                </div>
+                <span className="group-hover:text-white transition-colors font-medium">L-V: 08:00 - 17:00 | Sáb: 08:00 - 14:00</span>
               </li>
             </ul>
           </div>
         </div>
 
-        <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500 gap-4">
+        <div className="border-t border-white/10 pt-10 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500 gap-6">
           <p>&copy; {new Date().getFullYear()} BioTerapias. Todos los derechos reservados.</p>
-          <div className="flex gap-4">
-            <span>Privacidad</span>
-            <span>Términos</span>
+          <div className="flex gap-8 items-center">
+            <a href="#" className="hover:text-white transition-colors">Privacidad</a>
+            <a href="#" className="hover:text-white transition-colors">Términos</a>
+            <div className="flex gap-2 grayscale opacity-50">
+              {/* Payment icons placeholders */}
+              <div className="w-8 h-5 bg-white/20 rounded"></div>
+              <div className="w-8 h-5 bg-white/20 rounded"></div>
+            </div>
           </div>
         </div>
       </div>

@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowDown, CheckCircle, Calendar, Home } from "lucide-react";
 import { motion } from "framer-motion";
 import heroImage from "@assets/generated_images/zen_clinic_therapy_room_with_plants_and_light.png";
+import brandLogo from "@assets/generated_images/../LOGO_BIOTERAPIAS_FINAL_1767549110772.jpeg";
 
 export default function Hero() {
   return (
@@ -22,9 +23,25 @@ export default function Hero() {
 
       <div className="container relative z-10 px-4 pt-20 text-center flex flex-col items-center">
         <motion.div
+          initial={{ opacity: 0, scale: 0.8 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
+          className="mb-8 relative"
+        >
+          <div className="w-24 h-24 md:w-32 md:h-32 rounded-full bg-white p-2 shadow-2xl ring-4 ring-white/10 mx-auto">
+            <img 
+              src={brandLogo} 
+              alt="BioTerapias Logo" 
+              className="w-full h-full object-contain"
+            />
+          </div>
+          <div className="absolute inset-0 rounded-full animate-ping-slow bg-white/20 -z-10"></div>
+        </motion.div>
+
+        <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
+          transition={{ duration: 0.8, delay: 0.2 }}
           className="max-w-4xl"
         >
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold text-white mb-6 leading-tight drop-shadow-lg">
