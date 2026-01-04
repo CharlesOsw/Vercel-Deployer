@@ -19,22 +19,22 @@ export default function About() {
               Sobre Nosotros
             </div>
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-secondary mb-6 leading-tight">
-              Bienestar real, sin promesas vacías.
+              Salud Integral basada en resultados, no en soluciones temporales.
             </h2>
             <div className="space-y-4 text-muted-foreground text-lg leading-relaxed mb-8">
               <p>
-                <strong className="text-secondary font-medium">BioTerapias</strong> nace para ofrecer un enfoque de bienestar donde lo principal es escucharte, entender tu caso y acompañarte con un plan realista. 
+                <strong className="text-secondary font-medium">BioTerapias</strong> nace para ofrecer un enfoque de restauración biológica donde lo principal es escucharte, aplicar protocolos de seguridad y acompañarte con un abordaje personalizado.
               </p>
               <p>
-                Aquí no vendemos "milagros": trabajamos con procesos, seguimiento y atención humana. Nuestro objetivo es ayudarte a sentirte mejor utilizando terapias complementarias, comunicación honesta y protocolos de seguridad.
+                Aquí no vendemos "milagros": trabajamos con procesos técnicos, seguimiento riguroso y atención humana. Nuestro objetivo es tu recuperación real utilizando terapias complementarias bajo estándares de excelencia.
               </p>
             </div>
 
             <div className="space-y-3 mb-8">
               {[
-                "Plan personalizado, no sesiones al azar",
-                "Enfoque responsable (sin promesas falsas)",
-                "Atención a domicilio en Quito",
+                "Diagnóstico de raíz para planes a tu medida",
+                "Terapias con sustento técnico y protocolos de seguridad",
+                "Sanación en la comodidad y privacidad de tu hogar",
                 "Reserva simple por WhatsApp"
               ].map((item, i) => (
                 <div key={i} className="flex items-center gap-3">
@@ -49,7 +49,7 @@ export default function About() {
             <div className="flex gap-8 border-t border-border pt-8">
               <div>
                 <h4 className="text-3xl font-bold text-primary">5+</h4>
-                <p className="text-sm text-muted-foreground">Años de experiencia</p>
+                <p className="text-sm text-muted-foreground">Hitos de confianza clínica</p>
               </div>
               <div>
                 <h4 className="text-3xl font-bold text-primary">500+</h4>

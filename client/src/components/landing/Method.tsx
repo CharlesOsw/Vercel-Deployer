@@ -5,26 +5,26 @@ export default function Method() {
   const steps = [
     {
       icon: <ClipboardList className="w-6 h-6 text-primary" />,
-      title: "1. Valoración Inicial",
-      desc: "Entendemos tu objetivo, antecedentes y necesidades en una charla de 10-15 min.",
+      title: "1. Evaluación de Perfil Terapéutico",
+      desc: "Entendemos tu objetivo, antecedentes y necesidades en una sesión de diagnóstico profesional.",
       color: "bg-blue-50"
     },
     {
       icon: <Stethoscope className="w-6 h-6 text-primary" />,
-      title: "2. Plan Recomendado",
-      desc: "Elegimos la terapia adecuada y trazamos una ruta realista para ti.",
+      title: "2. Diseño de Hoja de Ruta Personalizada",
+      desc: "Elegimos la terapia adecuada y trazamos una ruta realista para tu restauración biológica.",
       color: "bg-green-50"
     },
     {
       icon: <Sparkles className="w-6 h-6 text-primary" />,
-      title: "3. Sesión Terapéutica",
-      desc: "Aplicamos el tratamiento con cuidado, higiene y protocolos seguros.",
+      title: "3. Aplicación bajo Estándares de Bioseguridad",
+      desc: "Realizamos la terapia con máximo rigor técnico, higiene y protocolos seguros.",
       color: "bg-purple-50"
     },
     {
       icon: <Activity className="w-6 h-6 text-primary" />,
-      title: "4. Seguimiento",
-      desc: "Medimos resultados, ajustamos si es necesario y cuidamos tu progreso.",
+      title: "4. Control de Evolución y Resultados",
+      desc: "Medimos tu progreso, ajustamos el plan y aseguramos el mantenimiento de tus resultados.",
       color: "bg-orange-50"
     }
   ];

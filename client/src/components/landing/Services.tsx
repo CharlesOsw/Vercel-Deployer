@@ -11,7 +11,7 @@ const services = [
     id: "biomagnetismo",
     title: "Biomagnetismo",
     category: "body",
-    description: "Apoya relajación, equilibrio y bienestar general usando imanes.",
+    description: "Equilibrio avanzado del pH y eliminación de cargas virales o bacterianas para restaurar la armonía biológica.",
     idealFor: ["Tensión física", "Cansancio mental", "Estrés sostenido"],
     duration: "45-60 min",
     valuation: false
@@ -20,7 +20,7 @@ const services = [
     id: "emocional",
     title: "Terapia Emocional",
     category: "stress",
-    description: "Sesión guiada para descargar, regular y recuperar calma.",
+    description: "Acompañamiento humano para liberar bloqueos energéticos y restaurar la paz mental.",
     idealFor: ["Sobrecarga emocional", "Ansiedad situacional", "Agotamiento"],
     duration: "60 min",
     valuation: false
@@ -29,8 +29,8 @@ const services = [
     id: "detox",
     title: "Desintoxicación Iónica",
     category: "body",
-    description: "Experiencia de pausa profunda para descanso y sensación de ligereza.",
-    idealFor: ["Semana intensa", "Estrés", "Sueño irregular"],
+    description: "Eliminación efectiva de metales pesados y residuos metabólicos mediante ósmosis controlada.",
+    idealFor: ["Semana intensa", "Estrés", "Residuos metabólicos"],
     duration: "30-40 min",
     valuation: false
   },
@@ -38,8 +38,8 @@ const services = [
     id: "colon",
     title: "Limpieza Intestinal",
     category: "digestive",
-    description: "Acompañamiento digestivo con selección y criterios de seguridad.",
-    idealFor: ["Pesadez", "Mala digestión", "Bienestar general"],
+    description: "Desintoxicación profunda del colon para restaurar la microbiota y eliminar la pesadez crónica. Nuestro servicio estrella.",
+    idealFor: ["Pesadez", "Mala digestión", "Cansancio crónico"],
     duration: "Variable",
     valuation: true
   },
@@ -47,7 +47,7 @@ const services = [
     id: "conoterapia",
     title: "Conoterapia",
     category: "body",
-    description: "Autocuidado tradicional con enfoque responsable y orientativo.",
+    description: "Higiene y alivio auditivo mediante termoterapia controlada para una limpieza profunda y segura.",
     idealFor: ["Higiene auditiva", "Relajación", "Tapones de cerumen"],
     duration: "30 min",
     valuation: false,
@@ -57,7 +57,7 @@ const services = [
     id: "neural",
     title: "Terapia Neural",
     category: "pain",
-    description: "Enfoque especializado para dolor persistente (previa evaluación).",
+    description: "La alternativa científica para el alivio de dolores crónicos y tratamiento de cicatrices interferentes.",
     idealFor: ["Dolor crónico", "Cicatrices", "Inflamación"],
     duration: "Variable",
     valuation: true

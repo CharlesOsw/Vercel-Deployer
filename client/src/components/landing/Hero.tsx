@@ -46,12 +46,13 @@ export default function Hero() {
           className="max-w-5xl w-full text-center"
         >
           <h1 className="text-5xl md:text-7xl lg:text-9xl font-heading font-bold text-white mb-8 leading-[1] drop-shadow-2xl">
-            Equilibrio para tu cuerpo. <br className="hidden md:block" />
-            <span className="text-primary">Calma para tu mente.</span>
+            Recupera tu salud y <br className="hidden md:block" />
+            <span className="text-primary">libérate del dolor</span> <br className="hidden md:block" />
+            <span className="text-white text-4xl md:text-6xl lg:text-7xl block mt-4">sin efectos secundarios</span>
           </h1>
           
-          <p className="text-lg md:text-2xl text-white/90 max-w-2xl mx-auto mb-10 md:mb-14 leading-relaxed font-light drop-shadow-md">
-            Terapias complementarias en Quito para aliviar tensión, recuperar bienestar y acompañarte con un plan claro y responsable.
+          <p className="text-lg md:text-2xl text-white/90 max-w-3xl mx-auto mb-10 md:mb-14 leading-relaxed font-light drop-shadow-md">
+            Sanación profunda a través de Biomagnetismo, Desintoxicación Iónica y Terapia Neural. Resultados reales para una salud integral.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 md:gap-6 justify-center items-center mb-12 md:mb-20">
@@ -68,7 +69,7 @@ export default function Hero() {
               className="bg-white/5 border-white/30 text-white hover:bg-white hover:text-black font-bold px-10 py-7 md:py-8 text-lg md:text-xl rounded-full w-full sm:w-auto transition-all backdrop-blur-md hover:scale-105 active:scale-95"
               onClick={() => document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' })}
             >
-              Ver terapias
+              Descubre cómo sanar
             </Button>
           </div>
 
