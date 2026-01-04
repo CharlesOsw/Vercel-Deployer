@@ -54,19 +54,19 @@ export default function Navbar() {
 
           {/* Desktop Menu - Enhanced visibility and spacing */}
           <div className="hidden md:flex items-center gap-10">
-            <div className="flex items-center gap-8 bg-white/5 backdrop-blur-md px-8 py-3 rounded-full border border-white/10 shadow-inner">
+            <div className="flex items-center gap-8 bg-black/20 backdrop-blur-xl px-8 py-3 rounded-full border border-white/10 shadow-2xl">
               {navLinks.map((link) => (
                 <a
                   key={link.name}
                   href={link.href}
-                  className="text-[13px] uppercase tracking-widest font-bold transition-all hover:text-primary text-white hover:scale-110"
+                  className="text-[12px] uppercase tracking-[0.2em] font-bold transition-all hover:text-primary text-white/90 hover:scale-105"
                 >
                   {link.name}
                 </a>
               ))}
             </div>
             <Button 
-              className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full px-10 py-6 text-sm shadow-2xl shadow-primary/40 hover:scale-105 active:scale-95 transition-all"
+              className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full px-10 py-6 text-xs tracking-widest shadow-2xl shadow-primary/40 hover:scale-105 active:scale-95 transition-all"
               onClick={() => window.location.href = "#reservations"}
             >
               RESERVAR AHORA

@@ -23,10 +23,26 @@ export default function Hero() {
 
       <div className="container relative z-10 px-4 flex flex-col items-center">
         <motion.div
+          initial={{ opacity: 0, scale: 0.8 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
+          className="mb-10 relative"
+        >
+          <div className="w-32 h-32 md:w-48 md:h-48 rounded-full bg-white p-3 shadow-2xl ring-8 ring-white/10 mx-auto flex items-center justify-center overflow-hidden">
+            <img 
+              src={brandLogo} 
+              alt="BioTerapias Logo" 
+              className="w-full h-full object-contain scale-110"
+            />
+          </div>
+          <div className="absolute inset-0 rounded-full animate-ping-slow bg-white/5 -z-10 scale-150"></div>
+        </motion.div>
+
+        <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, ease: "easeOut" }}
-          className="max-w-5xl w-full mt-24 md:mt-0"
+          transition={{ duration: 1, ease: "easeOut", delay: 0.2 }}
+          className="max-w-5xl w-full text-center"
         >
           <h1 className="text-5xl md:text-7xl lg:text-9xl font-heading font-bold text-white mb-8 leading-[1] drop-shadow-2xl">
             Equilibrio para tu cuerpo. <br className="hidden md:block" />
