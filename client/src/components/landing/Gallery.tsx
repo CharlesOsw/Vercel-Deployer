@@ -1,47 +1,85 @@
 import { motion } from "framer-motion";
-import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
-import heroImg from "@assets/generated_images/zen_clinic_therapy_room_with_plants_and_light.png";
-import magnetsImg from "@assets/generated_images/close_up_of_magnetic_therapy_magnets_on_skin.png";
-import consultImg from "@assets/generated_images/therapist_consulting_with_patient_friendly.png";
 import { ZoomIn } from "lucide-react";
+import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
 
 const images = [
-  { src: magnetsImg, alt: "Terapia con imanes", span: "col-span-1 row-span-1" },
-  { src: heroImg, alt: "Consultorio Relax", span: "col-span-1 md:col-span-2 row-span-2" },
-  { src: consultImg, alt: "Atención Personalizada", span: "col-span-1 row-span-1" },
-  { src: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=800", alt: "Bienestar", span: "col-span-1 row-span-1" },
-  { src: "https://images.unsplash.com/photo-1544367563-12123d8965cd?auto=format&fit=crop&q=80&w=800", alt: "Relajación", span: "col-span-1 row-span-1" },
+  {
+    url: "https://res.cloudinary.com/dtqrmtxpo/image/upload/v1767564513/terapiapato1_sn4qbr.jpg",
+    title: "Terapia Profesional",
+    span: "md:col-span-2 md:row-span-2"
+  },
+  {
+    url: "https://res.cloudinary.com/dtqrmtxpo/image/upload/v1767564513/ionic3_ctpq31.jpg",
+    title: "Desintoxicación Iónica",
+    span: "md:col-span-1 md:row-span-1"
+  },
+  {
+    url: "https://res.cloudinary.com/dtqrmtxpo/image/upload/v1767564513/conoterapia1_n7v7lv.jpg",
+    title: "Conoterapia",
+    span: "md:col-span-1 md:row-span-1"
+  },
+  {
+    url: "https://res.cloudinary.com/dtqrmtxpo/image/upload/v1767564513/energiamujer1_cmlc3v.jpg",
+    title: "Equilibrio Energético",
+    span: "md:col-span-1 md:row-span-2"
+  },
+  {
+    url: "https://res.cloudinary.com/dtqrmtxpo/image/upload/v1767564513/imanes2_utvqit.jpg",
+    title: "Biomagnetismo",
+    span: "md:col-span-1 md:row-span-1"
+  }
 ];
 
 export default function Gallery() {
   return (
-    <section className="py-20 bg-white">
+    <section id="gallery" className="py-24 bg-black">
       <div className="container px-4 mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-3xl font-heading font-bold text-secondary mb-4">Nuestras Instalaciones</h2>
-          <p className="text-muted-foreground">Un ambiente diseñado para tu calma y seguridad.</p>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="inline-block px-4 py-1.5 bg-primary/10 text-primary text-sm font-bold rounded-full mb-4 tracking-widest uppercase"
+          >
+            Nuestras Instalaciones & Terapias
+          </motion.div>
+          <h2 className="text-4xl md:text-5xl font-heading font-bold text-white mb-6">
+            Espacios diseñados para tu <span className="text-primary">sanación</span>
+          </h2>
+          <p className="text-white/60 max-w-2xl mx-auto text-lg">
+            Un ambiente de paz y profesionalismo donde cada detalle está pensado para tu comodidad y bienestar integral.
+          </p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[200px]">
-          {images.map((img, i) => (
-            <Dialog key={i}>
+        <div className="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-4 h-auto md:h-[800px]">
+          {images.map((img, index) => (
+            <Dialog key={index}>
               <DialogTrigger asChild>
-                <motion.div 
-                  className={`relative rounded-2xl overflow-hidden cursor-pointer group ${img.span}`}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
+                <motion.div
+                  initial={{ opacity: 0, scale: 0.9 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
-                  whileHover={{ scale: 1.03 }}
-                  transition={{ duration: 0.5, ease: "easeOut" }}
+                  transition={{ duration: 0.5, delay: index * 0.1 }}
+                  className={`relative group overflow-hidden rounded-2xl bg-secondary/50 cursor-pointer ${img.span}`}
                 >
-                  <img src={img.src} alt={img.alt} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
-                  <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
-                    <ZoomIn className="text-white w-8 h-8 drop-shadow-lg" />
+                  <img
+                    src={img.url}
+                    alt={img.title}
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+                    <ZoomIn className="text-white w-8 h-8 mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-150" />
+                    <h3 className="text-white font-bold text-xl transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                      {img.title}
+                    </h3>
+                    <p className="text-primary text-sm font-medium tracking-widest uppercase mt-2 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">
+                      BioTerapias Quito
+                    </p>
                   </div>
                 </motion.div>
               </DialogTrigger>
-              <DialogContent className="max-w-4xl bg-transparent border-none p-0 shadow-none">
-                <img src={img.src} alt={img.alt} className="w-full h-auto rounded-lg shadow-2xl" />
+              <DialogContent className="max-w-4xl bg-black/90 border-white/10 p-0 overflow-hidden">
+                <img src={img.url} alt={img.title} className="w-full h-auto object-contain" />
               </DialogContent>
             </Dialog>
           ))}
