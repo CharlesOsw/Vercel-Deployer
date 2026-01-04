@@ -27,58 +27,60 @@ export default function Navbar() {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "bg-secondary py-2 shadow-md" : "bg-transparent py-4"
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+        scrolled ? "bg-secondary/95 backdrop-blur-md py-2 shadow-xl" : "bg-transparent py-6"
       }`}
     >
-      <div className="container mx-auto px-4 flex justify-between items-center">
-        {/* Logo */}
-        <a href="#" className="flex items-center gap-3 group">
-          <div className="relative w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden bg-white shadow-xl group-hover:scale-105 transition-transform duration-300 ring-2 ring-white/20">
-             <img 
-               src={brandLogo} 
-               alt="BioTerapias Logo" 
-               className="w-full h-full object-contain"
-             />
-          </div>
-          <div className="flex flex-col">
-            <span className={`text-xl md:text-2xl font-heading font-bold tracking-tight leading-none ${scrolled ? "text-white" : "text-white drop-shadow-md"}`}>
-              BioTerapias
-            </span>
-            <span className={`text-[10px] uppercase tracking-[0.2em] font-medium mt-1 ${scrolled ? "text-white/60" : "text-white/80"}`}>
-              Quito, Ecuador
-            </span>
-          </div>
-        </a>
+      <div className="container mx-auto px-4">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-6 md:gap-0">
+          {/* Logo Section */}
+          <a href="#" className="flex items-center gap-4 group">
+            <div className="relative w-14 h-14 md:w-16 md:h-16 rounded-full overflow-hidden bg-white shadow-2xl group-hover:scale-110 transition-transform duration-500 ring-4 ring-white/20">
+               <img 
+                 src={brandLogo} 
+                 alt="BioTerapias Logo" 
+                 className="w-full h-full object-contain p-1"
+               />
+            </div>
+            <div className="flex flex-col">
+              <span className={`text-2xl md:text-3xl font-heading font-bold tracking-tight leading-none ${scrolled ? "text-white" : "text-white drop-shadow-2xl"}`}>
+                BioTerapias
+              </span>
+              <span className={`text-[11px] uppercase tracking-[0.3em] font-semibold mt-1.5 ${scrolled ? "text-primary" : "text-white/90"}`}>
+                Salud & Equilibrio
+              </span>
+            </div>
+          </a>
 
-        {/* Desktop Menu */}
-        <div className="hidden md:flex items-center gap-8">
-          {navLinks.map((link) => (
-            <a
-              key={link.name}
-              href={link.href}
-              className={`text-sm font-medium transition-colors hover:text-primary ${
-                scrolled ? "text-white/90" : "text-white"
-              }`}
+          {/* Desktop Menu - Enhanced visibility and spacing */}
+          <div className="hidden md:flex items-center gap-10">
+            <div className="flex items-center gap-8 bg-white/5 backdrop-blur-md px-8 py-3 rounded-full border border-white/10 shadow-inner">
+              {navLinks.map((link) => (
+                <a
+                  key={link.name}
+                  href={link.href}
+                  className="text-[13px] uppercase tracking-widest font-bold transition-all hover:text-primary text-white hover:scale-110"
+                >
+                  {link.name}
+                </a>
+              ))}
+            </div>
+            <Button 
+              className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full px-10 py-6 text-sm shadow-2xl shadow-primary/40 hover:scale-105 active:scale-95 transition-all"
+              onClick={() => window.location.href = "#reservations"}
             >
-              {link.name}
-            </a>
-          ))}
-          <Button 
-            className="bg-primary hover:bg-primary/90 text-white font-semibold rounded-full px-6 shadow-lg shadow-primary/20"
-            onClick={() => window.location.href = "#reservations"}
-          >
-            Reservar
-          </Button>
-        </div>
+              RESERVAR AHORA
+            </Button>
+          </div>
 
-        {/* Mobile Toggle */}
-        <button
-          className="md:hidden text-white p-2 hover:bg-white/10 rounded-full transition-colors"
-          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-        >
-          {mobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
-        </button>
+          {/* Mobile Toggle */}
+          <button
+            className="md:hidden text-white p-2 hover:bg-white/10 rounded-full transition-colors self-end md:self-auto absolute top-4 right-4"
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          >
+            {mobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile Menu */}
