@@ -17,6 +17,11 @@ const testimonials = [
     name: "Andrea S.",
     text: "La terapia emocional me dio mucha paz. Me sentí escuchada y el ambiente es súper tranquilo.",
     stars: 5
+  },
+  {
+    name: "Ricardo M.",
+    text: "La limpieza intestinal cambió mi energía por completo. Me liberé de la pesadez crónica y ahora tengo mucha más claridad mental. Profesionales de verdad.",
+    stars: 5
   }
 ];
 

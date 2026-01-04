@@ -1,5 +1,6 @@
-import { MapPin, Phone, Mail, Clock, Facebook, Instagram } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, Facebook, Instagram, Sparkles, ArrowRight } from "lucide-react";
 import brandLogo from "@assets/generated_images/../LOGO_BIOTERAPIAS_FINAL_1767549110772.jpeg";
+import { Button } from "@/components/ui/button";
 
 export default function Footer() {
   return (
@@ -29,18 +30,20 @@ export default function Footer() {
               “El poder curativo de los imanes”. <br/>
               Centro especializado en terapias complementarias con un enfoque humano y responsable en el sector de Caupicho, Quito.
             </p>
-            <div className="flex gap-4 pt-2">
-              <a href="#" className="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:scale-110 transition-all duration-300 border border-white/10">
-                <Facebook className="w-6 h-6" />
-              </a>
-              <a href="#" className="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:scale-110 transition-all duration-300 border border-white/10">
-                <Instagram className="w-6 h-6" />
-              </a>
+            <div className="flex flex-wrap gap-4 pt-4">
+              <Button 
+                variant="outline"
+                className="bg-primary/20 border-primary text-white hover:bg-primary transition-all rounded-full flex items-center gap-2 px-6"
+                onClick={() => window.open("https://drive.google.com/file/d/14wD0M3J_FmJ3UPiLzPz26tPp2UlO9In1/view?usp=drive_link", "_blank")}
+              >
+                <Sparkles className="w-4 h-4" />
+                Guía Gratuita de Terapias
+              </Button>
             </div>
           </div>
 
           {/* Links */}
-          <div className="md:col-span-3 space-y-6">
+          <div className="md:col-span-2 space-y-6">
             <h4 className="text-xl font-bold relative inline-block">
               Enlaces
               <span className="absolute bottom-[-8px] left-0 w-8 h-1 bg-primary rounded-full"></span>
@@ -65,7 +68,17 @@ export default function Footer() {
                 <div className="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center shrink-0 group-hover:bg-primary/20 transition-colors">
                   <MapPin className="w-5 h-5 text-primary" />
                 </div>
-                <span className="group-hover:text-white transition-colors">Quito, Sector Caupicho, calle E5 y S52B. (A 2 cuadras de la iglesia)</span>
+                <div className="flex flex-col gap-2">
+                  <span className="group-hover:text-white transition-colors">Quito, Sector Caupicho, calle E5 y S52B. (A 2 cuadras de la iglesia)</span>
+                  <a 
+                    href="https://maps.app.goo.gl/RgKFdDZ5giYbt7Na8y" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-primary hover:text-white underline text-sm font-bold flex items-center gap-1"
+                  >
+                    Ver en Google Maps <ArrowRight className="w-3 h-3" />
+                  </a>
+                </div>
               </li>
               <li className="flex items-center gap-4 group">
                 <div className="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center shrink-0 group-hover:bg-primary/20 transition-colors">
