@@ -1,8 +1,9 @@
 import { Button } from "@/components/ui/button";
 import { ArrowDown, CheckCircle, Calendar, Home } from "lucide-react";
 import { motion } from "framer-motion";
-import heroImage from "@assets/generated_images/zen_clinic_therapy_room_with_plants_and_light.png";
 import brandLogo from "@assets/generated_images/../LOGO_BIOTERAPIAS_FINAL_1767549110772.jpeg";
+
+const heroImage = "https://res.cloudinary.com/dtqrmtxpo/image/upload/v1767562599/land1_uejzh1.jpg";
 
 export default function Hero() {
   return (
