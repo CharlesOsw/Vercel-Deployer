@@ -8,7 +8,10 @@ export default function Hero() {
     <section id="hero" className="relative h-screen w-full flex items-center justify-center overflow-hidden">
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
-        <img
+        <motion.img
+          initial={{ scale: 1.1, opacity: 0 }}
+          animate={{ scale: 1, opacity: 1 }}
+          transition={{ duration: 1.5, ease: "easeOut" }}
           src={heroImage}
           alt="BioTerapias Clinic"
           className="w-full h-full object-cover"

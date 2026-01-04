@@ -28,10 +28,13 @@ export default function Gallery() {
               <DialogTrigger asChild>
                 <motion.div 
                   className={`relative rounded-2xl overflow-hidden cursor-pointer group ${img.span}`}
-                  whileHover={{ scale: 1.02 }}
-                  transition={{ duration: 0.3 }}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  whileHover={{ scale: 1.03 }}
+                  transition={{ duration: 0.5, ease: "easeOut" }}
                 >
-                  <img src={img.src} alt={img.alt} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+                  <img src={img.src} alt={img.alt} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
                     <ZoomIn className="text-white w-8 h-8 drop-shadow-lg" />
                   </div>

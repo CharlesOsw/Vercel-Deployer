@@ -65,12 +65,16 @@ export default function About() {
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.2 }}
+            transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
             className="relative"
           >
-            <div className="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl relative z-10">
+            <motion.div 
+              className="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl relative z-10"
+              whileHover={{ scale: 1.02 }}
+              transition={{ duration: 0.4 }}
+            >
                <img src={consultImage} alt="Consultorio" className="w-full h-full object-cover" />
-            </div>
+            </motion.div>
             
             {/* Decorative elements */}
             <div className="absolute -bottom-6 -right-6 w-full h-full border-2 border-primary/20 rounded-2xl z-0 hidden lg:block"></div>
