@@ -9,7 +9,7 @@ const images = [
     span: "md:col-span-2 md:row-span-2"
   },
   {
-    url: "https://res.cloudinary.com/dtqrmtxpo/image/upload/v1767572635/Captura_de_pantalla_2026-01-04_192254_ovnklh.png",
+    url: "https://res.cloudinary.com/dtqrmtxpo/image/upload/v1767573675/WhatsApp_Image_2026-01-04_at_7.36.00_PM_vwiqrx.jpg",
     title: "Nuestro Consultorio",
     span: "md:col-span-2 md:row-span-1"
   },
