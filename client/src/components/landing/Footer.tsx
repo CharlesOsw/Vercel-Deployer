@@ -63,6 +63,17 @@ export default function Footer() {
               Contacto Directo
               <span className="absolute bottom-[-8px] left-0 w-8 h-1 bg-primary rounded-full"></span>
             </h4>
+            <div className="rounded-xl overflow-hidden h-48 w-full border border-white/10 mb-6 grayscale hover:grayscale-0 transition-all duration-500 shadow-2xl">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d498.7190414438285!2d-78.53609616997946!3d-0.3295313666836254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d5a3006e3077ed%3A0x14dd775ed83c71ee!2sBiomagnetismo!5e0!3m2!1ses-419!2sus!4v1767570768446!5m2!1ses-419!2sus" 
+                width="100%" 
+                height="100%" 
+                style={{ border: 0 }} 
+                allowFullScreen={true} 
+                loading="lazy" 
+                referrerPolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
             <ul className="space-y-5 text-gray-400 text-base">
               <li className="flex items-start gap-4 group">
                 <div className="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center shrink-0 group-hover:bg-primary/20 transition-colors">
@@ -70,14 +81,6 @@ export default function Footer() {
                 </div>
                 <div className="flex flex-col gap-2">
                   <span className="group-hover:text-white transition-colors">Quito, Sector Caupicho, calle E5 y S52B. (A 2 cuadras de la iglesia)</span>
-                  <a 
-                    href="https://maps.app.goo.gl/RgKFdDZ5giYbt7Na8y" 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    className="text-primary hover:text-white underline text-sm font-bold flex items-center gap-1"
-                  >
-                    Ver en Google Maps <ArrowRight className="w-3 h-3" />
-                  </a>
                 </div>
               </li>
               <li className="flex items-center gap-4 group">
