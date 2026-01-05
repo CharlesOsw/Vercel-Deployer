@@ -87,13 +87,13 @@ export default function Services() {
         </div>
 
         <Tabs defaultValue="all" className="w-full mb-12" onValueChange={setActiveTab}>
-          <div className="flex justify-center mb-8 overflow-x-auto pb-4 md:pb-0">
-            <TabsList className="bg-muted p-1 rounded-full h-auto flex-wrap justify-center">
-              <TabsTrigger value="all" className="rounded-full px-6 py-2 data-[state=active]:bg-white data-[state=active]:shadow-sm">Todas</TabsTrigger>
-              <TabsTrigger value="stress" className="rounded-full px-6 py-2 data-[state=active]:bg-white data-[state=active]:shadow-sm">Estrés & Descanso</TabsTrigger>
-              <TabsTrigger value="body" className="rounded-full px-6 py-2 data-[state=active]:bg-white data-[state=active]:shadow-sm">Bienestar Corporal</TabsTrigger>
-              <TabsTrigger value="digestive" className="rounded-full px-6 py-2 data-[state=active]:bg-white data-[state=active]:shadow-sm">Digestivo</TabsTrigger>
-              <TabsTrigger value="pain" className="rounded-full px-6 py-2 data-[state=active]:bg-white data-[state=active]:shadow-sm">Dolor & Recuperación</TabsTrigger>
+          <div className="flex justify-center mb-8">
+            <TabsList className="bg-muted p-1 rounded-full h-auto flex flex-wrap justify-center gap-1 md:gap-0">
+              <TabsTrigger value="all" className="rounded-full px-4 md:px-6 py-2 text-xs md:text-sm data-[state=active]:bg-white data-[state=active]:shadow-sm">Todas</TabsTrigger>
+              <TabsTrigger value="stress" className="rounded-full px-4 md:px-6 py-2 text-xs md:text-sm data-[state=active]:bg-white data-[state=active]:shadow-sm">Estrés & Descanso</TabsTrigger>
+              <TabsTrigger value="body" className="rounded-full px-4 md:px-6 py-2 text-xs md:text-sm data-[state=active]:bg-white data-[state=active]:shadow-sm">Bienestar Corporal</TabsTrigger>
+              <TabsTrigger value="digestive" className="rounded-full px-4 md:px-6 py-2 text-xs md:text-sm data-[state=active]:bg-white data-[state=active]:shadow-sm">Digestivo</TabsTrigger>
+              <TabsTrigger value="pain" className="rounded-full px-4 md:px-6 py-2 text-xs md:text-sm data-[state=active]:bg-white data-[state=active]:shadow-sm">Dolor & Recuperación</TabsTrigger>
             </TabsList>
           </div>
 

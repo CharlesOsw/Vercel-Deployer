@@ -51,7 +51,7 @@ export default function Gallery() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-4 h-auto md:h-[800px]">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 md:grid-rows-2 gap-4 h-auto md:h-[800px]">
           {images.map((img, index) => (
             <Dialog key={index}>
               <DialogTrigger asChild>
@@ -60,7 +60,7 @@ export default function Gallery() {
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className={`relative group overflow-hidden rounded-2xl bg-secondary/50 cursor-pointer ${img.span}`}
+                  className={`relative group overflow-hidden rounded-2xl bg-secondary/50 cursor-pointer min-h-[250px] md:min-h-0 ${img.span}`}
                 >
                   <img
                     src={img.url}

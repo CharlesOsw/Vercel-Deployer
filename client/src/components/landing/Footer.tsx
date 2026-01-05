@@ -13,7 +13,7 @@ export default function Footer() {
           
           {/* Brand */}
           <div className="md:col-span-5 space-y-6">
-            <div className="flex items-center gap-4">
+            <div className="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-4">
                <div className="w-16 h-16 rounded-full bg-white p-1 shadow-2xl ring-2 ring-white/10">
                  <img 
                    src={brandLogo} 
@@ -26,14 +26,14 @@ export default function Footer() {
                  <span className="text-xs uppercase tracking-[0.3em] text-primary font-semibold mt-1 block">Salud & Equilibrio</span>
                </div>
             </div>
-            <p className="text-gray-400 text-lg leading-relaxed max-w-md">
+            <p className="text-gray-400 text-lg leading-relaxed max-w-md mx-auto sm:mx-0 text-center sm:text-left">
               “El poder curativo de los imanes”. <br/>
               Centro especializado en terapias complementarias con un enfoque humano y responsable en el sector de Caupicho, Quito.
             </p>
-            <div className="flex flex-wrap gap-4 pt-4">
+            <div className="flex flex-wrap justify-center sm:justify-start gap-4 pt-4">
               <Button 
                 variant="outline"
-                className="bg-primary/20 border-primary text-white hover:bg-primary transition-all rounded-full flex items-center gap-2 px-6"
+                className="bg-primary/20 border-primary text-white hover:bg-primary transition-all rounded-full flex items-center gap-2 px-6 w-full sm:w-auto"
                 onClick={() => window.open("https://drive.google.com/file/d/14wD0M3J_FmJ3UPiLzPz26tPp2UlO9In1/view?usp=drive_link", "_blank")}
               >
                 <Sparkles className="w-4 h-4" />
