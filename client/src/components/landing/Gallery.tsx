@@ -9,6 +9,11 @@ const images = [
     span: "md:col-span-2 md:row-span-2"
   },
   {
+    url: "https://res.cloudinary.com/dtqrmtxpo/image/upload/v1767572635/Captura_de_pantalla_2026-01-04_192254_ovnklh.png",
+    title: "Nuestro Consultorio",
+    span: "md:col-span-2 md:row-span-1"
+  },
+  {
     url: "https://res.cloudinary.com/dtqrmtxpo/image/upload/v1767564513/ionic3_ctpq31.jpg",
     title: "Desintoxicación Iónica",
     span: "md:col-span-1 md:row-span-1"
@@ -21,7 +26,7 @@ const images = [
   {
     url: "https://res.cloudinary.com/dtqrmtxpo/image/upload/v1767564513/energiamujer1_cmlc3v.jpg",
     title: "Equilibrio Energético",
-    span: "md:col-span-1 md:row-span-2"
+    span: "md:col-span-1 md:row-span-1"
   },
   {
     url: "https://res.cloudinary.com/dtqrmtxpo/image/upload/v1767564513/imanes2_utvqit.jpg",
